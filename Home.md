@@ -1,6 +1,6 @@
 Welcome to the mumps_archive wiki!
 
-mumps_archive is a git repository hosting many versions of MUMPS solver. **The source code available here are the exact tar ball of the original project, but the original developers have nothing to do with the current project.**
+mumps_archive is a git repository hosting many versions of MUMPS solver. **The source code available here are the exact tar ball of the original project, but the MUMPS developers have nothing to do with the current project.**
 
 Information on this solver can be found here : [https://mumps-solver.org/](https://mumps-solver.org/)
 
