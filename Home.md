@@ -11,7 +11,7 @@ To add a new version of mumps in this repo, I run the following script in a clon
 set -ex
 version="5.8.2"
 
-# I erase everything except the .git/ folder
+# ACHTUNG ! I erase everything except the .git/ folder
 rm -rf *
 curl -kL https://mumps-solver.org/MUMPS_${version}.tar.gz | tar -z -x --strip 1
 COMMIT_DATE=$(sed -n '2p' VERSION)
