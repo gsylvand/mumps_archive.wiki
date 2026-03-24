@@ -11,7 +11,6 @@ To add a new version in this repo, I use the following script:
 set -ex
 version="5.8.2"
 
-rm -rf *
 curl -kL https://mumps-solver.org/MUMPS_${version}.tar.gz | tar -z -x --strip 1
 COMMIT_DATE=$(sed -n '2p' VERSION)
 git add *
