@@ -5,12 +5,14 @@ _mumps_archive_ is a git repository hosting many versions (not all) of MUMPS Sol
 The officiel server is [https://mumps-solver.org/](https://mumps-solver.org/). All informations on this solver can be found there. 
 MUMPS Solver is now maintained and developed by [MUMPS Technologies](https://mumps-tech.com/).
 
-To add a new version in this repo, I use the following script:
+To add a new version of mumps in this repo, I run the following script in a clone of the repo:
 ```
 #!/usr/bin/env bash
 set -ex
 version="5.8.2"
 
+# I erase everything except the .git/ folder
+rm -rf *
 curl -kL https://mumps-solver.org/MUMPS_${version}.tar.gz | tar -z -x --strip 1
 COMMIT_DATE=$(sed -n '2p' VERSION)
 git add *
