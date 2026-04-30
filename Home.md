@@ -9,7 +9,7 @@ To add a new version of mumps in this repo, I run the following script in a clon
 ```
 #!/usr/bin/env bash
 set -ex
-version="5.8.2"
+version="5.9.0"
 
 # ACHTUNG ! I erase everything except the .git/ folder
 rm -rf *
@@ -20,4 +20,4 @@ GIT_COMMITTER_DATE="$COMMIT_DATE" git commit --date="$COMMIT_DATE" -m "MUMPS v${
 git tag "${version}"
 ```
 
-Note: this script was incorrect, and I discovered that some files removed from MUMPS archive in some old versions were still there up to version 5.8.2 (like:  `COPYRIGHT, Conditions_of_Use, test/Makefile, test/README_simpletest, test/c_example.c, test/csimpletest.F, test/dsimpletest.F, test/input_simpletest_cmplx, test/input_simpletest_real, test/ssimpletest.F, test/zsimpletest.F`). Sorry about that, it should be fixed in version 5.9.0, maybe at some point I will completely rewrite the git history to fix that.
+Note: this script was incorrect, and I discovered that some files removed from MUMPS archive in some old versions were still there up to version 5.8.2 in this repository (like:  `COPYRIGHT, Conditions_of_Use, test/Makefile, test/README_simpletest, test/c_example.c, test/csimpletest.F, test/dsimpletest.F, test/input_simpletest_cmplx, test/input_simpletest_real, test/ssimpletest.F, test/zsimpletest.F`). Sorry about that, it should be fixed in version 5.9.0, maybe at some point I will completely rewrite the git history to fix that.
