@@ -19,3 +19,5 @@ git add .
 GIT_COMMITTER_DATE="$COMMIT_DATE" git commit --date="$COMMIT_DATE" -m "MUMPS v${version}" --author="The MUMPS Team<contact@mumps-tech.com>"
 git tag "${version}"
 ```
+
+Note: this script was incorrect, and I discovered that some files removed from MUMPS archive in some old versions were still there (like:  `COPYRIGHT, Conditions_of_Use, test/Makefile, test/README_simpletest, test/c_example.c, test/csimpletest.F, test/dsimpletest.F, test/input_simpletest_cmplx, test/input_simpletest_real, test/ssimpletest.F, test/zsimpletest.F`). Sorry about that, maybe at some point I will completely rewrite the git history to fix that.
