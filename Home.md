@@ -15,7 +15,7 @@ version="5.8.2"
 rm -rf *
 curl -kL https://mumps-solver.org/MUMPS_${version}.tar.gz | tar -z -x --strip 1
 COMMIT_DATE=$(sed -n '2p' VERSION)
-git add *
+git add .
 GIT_COMMITTER_DATE="$COMMIT_DATE" git commit --date="$COMMIT_DATE" -m "MUMPS v${version}" --author="The MUMPS Team<contact@mumps-tech.com>"
 git tag "${version}"
 ```
