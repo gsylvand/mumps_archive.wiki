@@ -5,6 +5,8 @@ _mumps_archive_ is a git repository hosting many versions (not all) of MUMPS Sol
 The officiel server is [https://mumps-solver.org/](https://mumps-solver.org/). All informations on this solver can be found there. 
 MUMPS Solver is now maintained and developed by [MUMPS Technologies](https://mumps-tech.com/).
 
+To compile MUMPS, I recommend using [https://github.com/scivision/mumps-superbuild](https://github.com/scivision/mumps-superbuild), a superbuild project that compiles MUMPS and its dependencies using CMake files.
+
 To add a new version of mumps in this repo, I run the following script in a clone of the repo:
 ```
 #!/usr/bin/env bash
